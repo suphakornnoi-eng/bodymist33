@@ -1,0 +1,102 @@
+[
+  {
+    "id": "fresh-spray-30ml",
+    "name": "น้ำหอมฉีดตัว Fresh เล็ก",
+    "mood": "fresh",
+    "type": "spray",
+    "size": "30ml",
+    "price": 89,
+    "image": "images/fresh.jpg",
+    "description": "กลิ่นสะอาด โปร่งเบา ให้ความรู้สึกสดชื่นตลอดวัน ขนาดพกพา เหมาะกับการพกติดกระเป๋า"
+  },
+  {
+    "id": "fresh-spray-100ml",
+    "name": "น้ำหอมฉีดตัว Fresh ใหญ่",
+    "mood": "fresh",
+    "type": "spray",
+    "size": "100ml",
+    "price": 199,
+    "image": "images/fresh.jpg",
+    "description": "กลิ่นสะอาด โปร่งเบา ให้ความรู้สึกสดชื่นตลอดวัน ขนาดใหญ่ คุ้มค่าสำหรับใช้ประจำวัน"
+  },
+  {
+    "id": "sweet-spray-30ml",
+    "name": "น้ำหอมฉีดตัว Sweet เล็ก",
+    "mood": "sweet",
+    "type": "spray",
+    "size": "30ml",
+    "price": 89,
+    "image": "images/sweet.jpg",
+    "description": "กลิ่นหวานนุ่มละมุน ติดผิวอย่างอ่อนโยน ขนาดพกพา เหมาะกับการพกติดกระเป๋า"
+  },
+  {
+    "id": "sweet-spray-100ml",
+    "name": "น้ำหอมฉีดตัว Sweet ใหญ่",
+    "mood": "sweet",
+    "type": "spray",
+    "size": "100ml",
+    "price": 199,
+    "image": "images/sweet.jpg",
+    "description": "กลิ่นหวานนุ่มละมุน ติดผิวอย่างอ่อนโยน ขนาดใหญ่ คุ้มค่าสำหรับใช้ประจำวัน"
+  },
+  {
+    "id": "confident-spray-30ml",
+    "name": "น้ำหอมฉีดตัว Confident เล็ก",
+    "mood": "confident",
+    "type": "spray",
+    "size": "30ml",
+    "price": 89,
+    "image": "images/confident.jpg",
+    "description": "กลิ่นหนักแน่น สุขุม เสริมบุคลิกให้ดูมั่นใจ ขนาดพกพา เหมาะกับการพกติดกระเป๋า"
+  },
+  {
+    "id": "confident-spray-100ml",
+    "name": "น้ำหอมฉีดตัว Confident ใหญ่",
+    "mood": "confident",
+    "type": "spray",
+    "size": "100ml",
+    "price": 199,
+    "image": "images/confident.jpg",
+    "description": "กลิ่นหนักแน่น สุขุม เสริมบุคลิกให้ดูมั่นใจ ขนาดใหญ่ คุ้มค่าสำหรับใช้ประจำวัน"
+  },
+  {
+    "id": "romance-spray-30ml",
+    "name": "น้ำหอมฉีดตัว Romance เล็ก",
+    "mood": "romance",
+    "type": "spray",
+    "size": "30ml",
+    "price": 89,
+    "image": "images/romance.jpg",
+    "description": "กลิ่นอบอุ่นละเมียด ชวนให้จดจำ ขนาดพกพา เหมาะกับการพกติดกระเป๋า"
+  },
+  {
+    "id": "romance-spray-100ml",
+    "name": "น้ำหอมฉีดตัว Romance ใหญ่",
+    "mood": "romance",
+    "type": "spray",
+    "size": "100ml",
+    "price": 199,
+    "image": "images/romance.jpg",
+    "description": "กลิ่นอบอุ่นละเมียด ชวนให้จดจำ ขนาดใหญ่ คุ้มค่าสำหรับใช้ประจำวัน"
+  },
+  {
+    "id": "fresh-rollon",
+    "name": "โรลออน Fresh",
+    "mood": "fresh",
+    "type": "rollon",
+    "size": null,
+    "price": 149,
+    "image": "images/fresh.jpg",
+    "description": "กลิ่นสะอาด โปร่งเบา ให้ความรู้สึกสดชื่นตลอดวัน แบบโรลออน ทาง่าย พกสะดวก"
+  },
+  {
+    "id": "sweet-rollon",
+    "name": "โรลออน Sweet",
+    "mood": "sweet",
+    "type": "rollon",
+    "size": null,
+    "price": 149,
+    "image": "images/sweet.jpg",
+    "description": "กลิ่นหวานนุ่มละมุน ติดผิวอย่างอ่อนโยน แบบโรลออน ทาง่าย พกสะดวก"
+  }
+]
